@@ -1,0 +1,336 @@
+html {
+  font-size: 37.5px;
+}
+
+.page {
+  background-color: rgba(255, 255, 255, 1);
+  position: relative;
+  width: 15.6rem;
+  height: 33.814rem;
+  overflow: hidden;
+}
+
+.image_1 {
+  width: 15.6rem;
+  height: 2.32rem;
+}
+
+.block_1 {
+  width: 15.6rem;
+  height: 31.52rem;
+  margin-bottom: 0.027rem;
+}
+
+.box_1 {
+  position: relative;
+  width: 14.534rem;
+  height: 0.8rem;
+  margin: 0.667rem 0 0 0.534rem;
+}
+
+.box_2 {
+  height: 0.267rem;
+  background: url(./img/e5779ee58e154338a3eb777e5b5f7943_mergeImage.png)
+    100% no-repeat;
+  background-size: 100% 100%;
+  margin-top: 0.267rem;
+  width: 0.64rem;
+}
+
+.image-wrapper_1 {
+  height: 0.267rem;
+  background: url(./img/1e266858364b42ee8dde40abf9a8f80d_mergeImage.png)
+    100% no-repeat;
+  background-size: 100% 100%;
+  width: 0.64rem;
+}
+
+.image_2 {
+  width: 0.64rem;
+  height: 0.267rem;
+}
+
+.text_1 {
+  width: 3.574rem;
+  height: 0.747rem;
+  overflow-wrap: break-word;
+  color: rgba(0, 0, 0, 1);
+  font-size: 0.533rem;
+  letter-spacing: 4px;
+  font-family: Cinzel-Regular;
+  font-weight: NaN;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 0.747rem;
+  margin: 0.027rem 0 0 4.854rem;
+}
+
+.label_1 {
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-left: 4.667rem;
+}
+
+.text_2 {
+  position: absolute;
+  left: 5.494rem;
+  top: 0.027rem;
+  width: 3.574rem;
+  height: 0.747rem;
+  overflow-wrap: break-word;
+  color: rgba(0, 0, 0, 1);
+  font-size: 0.533rem;
+  letter-spacing: 4px;
+  font-family: Cinzel-Regular;
+  font-weight: NaN;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 0.747rem;
+}
+
+.text_3 {
+  position: absolute;
+  left: 5.494rem;
+  top: 0.027rem;
+  width: 3.574rem;
+  height: 0.747rem;
+  overflow-wrap: break-word;
+  color: rgba(0, 0, 0, 1);
+  font-size: 0.533rem;
+  letter-spacing: 4px;
+  font-family: Cinzel-Regular;
+  font-weight: NaN;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 0.747rem;
+}
+
+.text-group_1 {
+  width: 4.56rem;
+  height: 1.867rem;
+  margin: 1.894rem 0 0 1.067rem;
+}
+
+.text_4 {
+  width: 1.787rem;
+  height: 0.96rem;
+  overflow-wrap: break-word;
+  color: rgba(26, 26, 26, 1);
+  font-size: 0.88rem;
+  letter-spacing: 0.3199999928474426px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.96rem;
+}
+
+.text_5 {
+  width: 4.56rem;
+  height: 0.427rem;
+  overflow-wrap: break-word;
+  color: rgba(156, 163, 175, 1);
+  font-size: 0.32rem;
+  letter-spacing: 1.2000000476837158px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.427rem;
+  margin-top: 0.48rem;
+}
+
+.text-wrapper_1 {
+  height: 1.44rem;
+  background: url(./img/FigmaDDSSlicePNG4b8e16da9fb71697bf0de3502cc7e8c7.png)
+    100% no-repeat;
+  background-size: 100% 100%;
+  width: 13.467rem;
+  margin: 1.28rem 0 0 1.067rem;
+}
+
+.text_6 {
+  width: 13.467rem;
+  height: 0.56rem;
+  overflow-wrap: break-word;
+  color: rgba(178, 178, 178, 1);
+  font-size: 0.533rem;
+  letter-spacing: 0.3199999928474426px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.56rem;
+  margin-top: 0.427rem;
+}
+
+.box_3 {
+  background-color: rgba(158, 158, 158, 1);
+  width: 13.467rem;
+  height: 0.027rem;
+  margin-left: 1.067rem;
+}
+
+.text-wrapper_2 {
+  height: 1.44rem;
+  background: url(./img/FigmaDDSSlicePNG4b8e16da9fb71697bf0de3502cc7e8c7.png)
+    100% no-repeat;
+  background-size: 100% 100%;
+  width: 13.467rem;
+  margin: 0.827rem 0 0 1.067rem;
+}
+
+.text_7 {
+  width: 13.467rem;
+  height: 0.56rem;
+  overflow-wrap: break-word;
+  color: rgba(178, 178, 178, 1);
+  font-size: 0.533rem;
+  letter-spacing: 0.3199999928474426px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.56rem;
+  margin-top: 0.427rem;
+}
+
+.box_4 {
+  background-color: rgba(158, 158, 158, 1);
+  width: 13.467rem;
+  height: 0.027rem;
+  margin-left: 1.067rem;
+}
+
+.text-wrapper_3 {
+  background-color: rgba(26, 26, 26, 1);
+  height: 1.547rem;
+  width: 13.467rem;
+  margin: 1.467rem 0 0 1.067rem;
+}
+
+.text_8 {
+  width: 2.374rem;
+  height: 0.4rem;
+  overflow-wrap: break-word;
+  color: rgba(255, 255, 255, 1);
+  font-size: 0.533rem;
+  letter-spacing: 3px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 0.4rem;
+  margin: 0.56rem 0 0 5.547rem;
+}
+
+.box_5 {
+  position: relative;
+  width: 13.467rem;
+  height: 0.507rem;
+  margin: 0.987rem 0 0 1.067rem;
+}
+
+.image_3 {
+  width: 1.467rem;
+  height: 0.48rem;
+  margin-top: 0.027rem;
+}
+
+.image_4 {
+  width: 1.174rem;
+  height: 0.48rem;
+}
+
+.text_9 {
+  position: absolute;
+  left: 11.467rem;
+  top: 0.027rem;
+  width: 2rem;
+  height: 0.4rem;
+  overflow-wrap: break-word;
+  color: rgba(156, 163, 175, 1);
+  font-size: 0.48rem;
+  letter-spacing: 1px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.4rem;
+}
+
+.text_10 {
+  position: absolute;
+  left: 0;
+  top: 0.027rem;
+  width: 2.507rem;
+  height: 0.4rem;
+  overflow-wrap: break-word;
+  color: rgba(156, 163, 175, 1);
+  font-size: 0.48rem;
+  letter-spacing: 1px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.4rem;
+}
+
+.box_6 {
+  width: 15.6rem;
+  height: 5.92rem;
+  background: url(./img/FigmaDDSSlicePNG718148d93924b3380d88558c46585dd0.png)
+    100% no-repeat;
+  background-size: 100% 100%;
+  margin: 10.8rem 0 0.027rem 0;
+}
+
+.text-group_2 {
+  width: 11.787rem;
+  height: 1.68rem;
+  margin: 1.307rem 0 0 1.067rem;
+}
+
+.text_11 {
+  width: 2.934rem;
+  height: 0.747rem;
+  overflow-wrap: break-word;
+  color: rgba(26, 26, 26, 1);
+  font-size: 0.48rem;
+  letter-spacing: 0.3199999928474426px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.747rem;
+}
+
+.text_12 {
+  width: 11.787rem;
+  height: 0.48rem;
+  overflow-wrap: break-word;
+  color: rgba(156, 163, 175, 1);
+  font-size: 0.293rem;
+  letter-spacing: 0.3199999928474426px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.454rem;
+  margin-top: 0.454rem;
+}
+
+.text_13 {
+  width: 7.12rem;
+  height: 0.374rem;
+  overflow-wrap: break-word;
+  color: rgba(209, 213, 219, 1);
+  font-size: 0.24rem;
+  letter-spacing: 1.7999999523162842px;
+  font-family: Noto Serif SC-Regular;
+  font-weight: NaN;
+  text-align: left;
+  white-space: nowrap;
+  line-height: 0.347rem;
+  margin: 1.28rem 0 1.28rem 1.067rem;
+}
